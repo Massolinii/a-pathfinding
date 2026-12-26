@@ -1,0 +1,32 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "a-pathfinding.vercel.app"
+        }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "embed"
+        }
+      ],
+      "destination": "https://massolinii.it/snippets/a-pathfinding",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/snippets/a-pathfinding",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/snippets/a-pathfinding/:path+",
+      "destination": "/:path+"
+    }
+  ]
+}
